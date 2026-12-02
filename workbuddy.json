@@ -1,0 +1,7 @@
+{
+  "display_name": "金属非金属矿山安全管理",
+  "display_name_en": "Metal & Nonmetal Mining Safety",
+  "version": "1.1.0",
+  "description_zh": "面向金属非金属矿山（非煤矿山）的安全管理与技术管理技能：覆盖风险分级管控、隐患排查四机制、重大事故隐患动态清零、复工复产安全检查、法规标准查询与合规自查、安全管理体系建设与台账表单编制，以及矿井通风测风、涌水量测定、巷道检查、反风试验等技术管理场景。内置现行核心法规速查、工作要点、可复用模板与生成脚本，适用于矿山企业技术负责人、安全管理部门及安全技术服务机构。",
+  "description_en": "A safety & technical management skill for metal-nonmetal (non-coal) mines: risk grading & control, hidden-hazard 'four-mechanism' governance, major-hazard dynamic clearance, work-resumption safety, regulation lookup & compliance self-check, management system building, and ledger/template generation. Bundles current regulation references, workflows, reusable templates and scripts. For mine technical/safety managers and safety-service providers."
+}
